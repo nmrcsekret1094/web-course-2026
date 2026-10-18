@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лента постов</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Лента постов</h1>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Поиск по заголовку..."
+        >
+
+        <section id="posts" class="posts"></section>
+
+        <p id="status" class="status"></p>
+
+        <button id="retry" hidden>Повторить загрузку</button>
+    </main>
+</body>
+</html>
